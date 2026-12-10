@@ -1,0 +1,15 @@
+{
+  "name": ".NET SDK Development",
+  "dockerComposeFile": "../compose.yaml",
+  "service": "dotnet",
+  "workspaceFolder": "/workspace",
+  "shutdownAction": "stopCompose",
+  "forwardPorts": [8080],
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-dotnettools.csdevkit"
+      ]
+    }
+  }
+}

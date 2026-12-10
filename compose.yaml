@@ -1,0 +1,15 @@
+services:
+  dotnet:
+    image: mcr.microsoft.com/dotnet/sdk:10.0
+    container_name: dotnet-sdk-dev
+    working_dir: /workspace
+    command: ["bash", "-lc", "sleep infinity"]
+    volumes:
+      - .:/workspace
+    ports:
+      - "5000:8080"
+    environment:
+      ASPNETCORE_URLS: http://+:8080
+    # Docker Desktop provides host.docker.internal automatically.
+    # It can be used to reach services exposed by Windows, including
+    # your existing SQL Server container when its port is published.
