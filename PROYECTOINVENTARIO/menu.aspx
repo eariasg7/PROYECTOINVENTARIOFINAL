@@ -85,7 +85,8 @@
             <div class="marca">Inventario</div>
             <ul class="navegacion">
                 <li><a class="activo" href="menu.aspx">Inicio</a></li>
-                <li><a href="Productos.aspx">Productos</a></li>
+                <li><a href="Usuarios.aspx">Usuarios</a></li>
+                <li><a href="Productos.aspx">Equipos</a></li>
                 <li><a href="tecnicos.aspx">Técnicos</a></li>
                 <li><a href="#asignaciones">Asignaciones</a></li>
                 <li><a href="#reparaciones">Reparaciones</a></li>

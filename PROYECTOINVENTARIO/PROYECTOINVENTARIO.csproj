@@ -71,6 +71,7 @@
     <Content Include="menu.aspx" />
     <Content Include="Asignaciones.aspx" />
     <Content Include="Productos.aspx" />
+    <Content Include="Usuarios.aspx" />
     <Content Include="Tecnicos.aspx" />
     <Content Include="Web.config" />
   </ItemGroup>
@@ -103,6 +104,13 @@
     </Compile>
     <Compile Include="Tecnicos.aspx.designer.cs">
       <DependentUpon>Tecnicos.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Usuarios.aspx.cs">
+      <DependentUpon>Usuarios.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Usuarios.aspx.designer.cs">
+      <DependentUpon>Usuarios.aspx</DependentUpon>
     </Compile>
   </ItemGroup>
   <ItemGroup>
