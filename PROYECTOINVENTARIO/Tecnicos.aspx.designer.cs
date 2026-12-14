@@ -78,13 +78,13 @@ namespace PROYECTOINVENTARIO
         protected global::System.Web.UI.WebControls.Label lbldireccion;
 
         /// <summary>
-        /// Control txtdireccion.
+        /// Control txtespecial.
         /// </summary>
         /// <remarks>
         /// Campo generado automáticamente.
         /// Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.TextBox txtdireccion;
+        protected global::System.Web.UI.WebControls.TextBox txtespecial;
 
         /// <summary>
         /// Control btnagregar.

@@ -5,7 +5,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head runat="server">
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
-    <title>Catálogo de productos</title>
+    <title>Catálogo de asignaciones</title>
      <link rel="stylesheet" type="text/css" href="/css/estilos.css" />
 </head>
 <body>
@@ -13,8 +13,8 @@
         <main class="pagina">
             <div class="contenedor">
                 <header class="encabezado">
-                    <h1>Catálogo de Reparaciones</h1>
-                    <p>Administra las reparaciones de los equipos de tu inventario de forma sencilla.</p>
+                    <h1>Catálogo de Asignaciones</h1>
+                    <p>Administra las asignaciones de las reparaciones de los equipos de tu inventario de forma sencilla.</p>
                 </header>
                 <section class="tarjeta">
                     <div class="tabla-contenedor">

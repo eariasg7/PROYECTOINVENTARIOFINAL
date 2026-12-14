@@ -88,8 +88,8 @@
                 <li><a href="Usuarios.aspx">Usuarios</a></li>
                 <li><a href="Productos.aspx">Equipos</a></li>
                 <li><a href="tecnicos.aspx">Técnicos</a></li>
-                <li><a href="#asignaciones">Asignaciones</a></li>
-                <li><a href="#reparaciones">Reparaciones</a></li>
+                <li><a href="Asignaciones.aspx">Asignaciones</a></li>
+                <li><a href="Reparaciones.aspx">Reparaciones</a></li>
             </ul>
         </nav>
         <main class="bienvenida">

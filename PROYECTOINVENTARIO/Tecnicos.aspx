@@ -31,14 +31,14 @@
                     <asp:TextBox ID="txtnombre" runat="server"></asp:TextBox>
                 </div>
                 <div class="campo">
-                    <asp:Label ID="lbldireccion" Text="Dirección" AssociatedControlID="txtdireccion" runat="server"></asp:Label>
-                    <asp:TextBox ID="txtdireccion" runat="server"></asp:TextBox>
+                    <asp:Label ID="lbldireccion" Text="Especialidad" AssociatedControlID="txtespecial" runat="server"></asp:Label>
+                    <asp:TextBox ID="txtespecial" runat="server"></asp:TextBox>
                 </div>
             </div>
             <div class="acciones">
-                <asp:Button ID="btnagregar" CssClass="boton boton-agregar" Text="Agregar" runat="server"  />
+                <asp:Button ID="btnagregar" CssClass="boton boton-agregar" Text="Agregar" runat="server"  OnClick="btnagregar_Click" />
                 <asp:Button ID="btnborrar" CssClass="boton boton-borrar" Text="Borrar" runat="server" OnClick="btnborrar_Click" />
-                <asp:Button ID="btnmodificar" CssClass="boton boton-modificar" Text="Modificar" runat="server" />
+                <asp:Button ID="btnmodificar" CssClass="boton boton-modificar" Text="Modificar" runat="server" OnClick="btnmodificar_Click" />
             </div>
         </section>
     </div>
